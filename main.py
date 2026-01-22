@@ -7,7 +7,9 @@ def students_classification(e):
 
     classification = float(document.getElementById('number1').value)
 
-    if classification >= 95:
+    if classification >100:
+        display(f'really no2w', target="result")
+    elif classification >= 95:
         display(f'bergamo 1', target="result")
     elif classification >= 91:
         display(f'bergamo 2', target="result")
@@ -20,3 +22,4 @@ def students_classification(e):
     else:
         display(f'failed', target="result")
     
+
